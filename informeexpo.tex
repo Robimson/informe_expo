@@ -1,0 +1,199 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\geometry{top=2.5cm, bottom=2.5cm, left=2.5cm, right=2.5cm}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{titlesec}
+
+% Formato de secciones en negro adecuado (sin colores)
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titleline]
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+
+\begin{document}
+
+\begin{center}
+    \LARGE \textbf{Informes de Exposiciones del II Corte} \\
+    \large \textbf{Evaluaciones de Proyectos de Fin de Curso (E3)} \\
+    \vspace{0.2cm}
+    \small \textbf{Asignatura:} Aplicaciones Distribuidas $\cdot$ \textbf{Periodo:} 2026--2027 \\
+    \rule{\linewidth}{1pt}
+\end{center}
+
+\vspace{0.5cm}
+
+% ==========================================
+% INFORME 1: SGA
+% ==========================================
+\section*{Informe de las exposiciones II Corte --- Proyecto SGA}
+\textbf{Modalidad:} Individual
+
+\subsection*{Descripción de la actividad}
+Evaluación de la defensa oral y del material de apoyo visual correspondientes a la tercera entrega (E3) del Proyecto de Fin de Curso. El grupo evaluado es el Grupo 2, a cargo del desarrollo del sistema ``SGA - Escuela de Educación Básica Provincias Unidas'', un software con arquitectura distribuida basado en microservicios, persistencia independiente y comunicación.
+
+\subsection*{En general, las diapositivas, qué porcentaje cumplen de los lineamientos dados en la guía:}
+\textbf{75\% de cumplimiento aproximadamente.}
+
+\textbf{Justificación técnica:} El mazo respeta la cantidad de diapositivas de contenido (15 en total, dentro del rango exigido de 14 a 18), la relación de aspecto 16:9, la declaración de uso de IA y el formato de referencias en norma IEEE. Se aplicó adecuadamente la regla de las dos líneas de texto por idea. No obstante, las diapositivas no cumplen con la numeración obligatoria en formato $n/N$ ni incluyen el pie de página fijo con la identificación del equipo.
+
+\subsection*{Especificación por cada integrante:}
+
+\subsubsection*{1. Pedro Leonardo Castro López}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\% aproximadamente.
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Medio, se dio a entender lo que estaban haciendo o el proceso del desarrollo de la actividad final que están haciendo.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Coherente, justificó de manera lógica cómo interactúan el módulo principal y los microservicios.
+    \item[\textbf{--}] \textbf{Aceptable suficiente el contenido de la diapositiva:} Sí, utilizó el diagrama de arquitectura de la diapositiva 4 como base para explicar el flujo de información y la validación de tokens de seguridad, evitando leer textualmente.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Sí, detalló la integración del backend Java desarrollado con Spring Boot y la definición de los contratos de comunicación mediante el archivo de protocolo de gRPC (\texttt{docente.proto}).
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Introdujo la problemática escolar (gestión en papel y falta de trazabilidad), los requisitos no funcionales del sistema, el mapa de puertos de red de los microservicios y la centralización de la seguridad con JWT SSO.
+\end{itemize}
+
+\subsubsection*{2. Ernesto Luna}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Realizó una exposición realista del estado de avance de su módulo, diferenciando claramente el backend del frontend.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible, explicó que el enfoque del equipo estuvo en consolidar las funcionalidades lógicas del backend de Secretaría antes que en la maquetación visual de las pantallas.
+    \item[\textbf{--}] \textbf{Suficiente el contenido de la diapositiva:} Sí. Desarrolló la idea de que la interfaz gráfica actual utiliza vistas de página única (Single Page) en React para automatizar la representación de datos del registro escolar de manera temporal.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Sí. Explicó la lógica programada en Spring Boot para realizar la carga masiva e importación de datos desde archivos Excel, lo cual permitió ingresar la información de 677 estudiantes bajo formatos estructurados.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Presentó el módulo de Secretaría, informando que el backend y las rutas REST están operativas, mientras que las pantallas de usuario finales y la generación de reportes en PDF se encuentran en estado pendiente.
+\end{itemize}
+
+\subsubsection*{3. Bedón}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Centró su explicación de forma entendible en la utilidad del módulo docente y el acceso de los usuarios en entornos reales.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Planteó con lógica la relación entre la mala conectividad de la institución y la necesidad de persistencia local en dispositivos móviles.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} Sí. Detalló que la aplicación móvil nativa es un valor agregado (``un plus'') diseñado específicamente para resolver problemas de red en zonas de campo, explicando cómo funciona la sincronización posterior.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Sí. Detalló que el microservicio de Docente se construyó en Python utilizando Django 6 y Django REST Framework (DRF), explicando además el uso de SQLite para el almacenamiento offline en la aplicación Android desarrollada en Kotlin.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Interpretó el cálculo de las notas trimestrales administrado desde Django, el esquema de base de datos \texttt{sga\_docente} en AWS, y el funcionamiento offline del cliente móvil Android para registrar asistencias y notas.
+\end{itemize}
+
+\subsubsection*{4. Juliana}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Su presentación fue entendible y en base a datos de rendimiento del sistema.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Argumentó por qué se seleccionó gRPC en lugar de APIs REST para la comunicación entre servicios críticos basándose en tiempos de respuesta.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} parcial. Utilizó la gráfica de latencia de la diapositiva 14 para explicar de manera práctica que los métodos gRPC de consulta y registro son aproximadamente 3 veces más veloces que una petición REST convencional.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} parcial. Interpretó de manera regular la implementación del microservicio de soporte técnico (CRUD de tickets y JWT compartido), identificó riesgos de seguridad en producción (tráfico gRPC plano sin TLS) y planteó el plan de pruebas con JUnit y Testcontainers para mitigar la baja cobertura en E4.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Interpretó de manera leve el módulo de soporte técnico, los resultados de las pruebas de latencia, la matriz de riesgos técnicos del proyecto, la deuda técnica acumulada y las conclusiones generales de la entrega sobre aislamiento de bases de datos.
+\end{itemize}
+
+\newpage
+
+% ==========================================
+% INFORME 2: SCLI
+% ==========================================
+\section*{Informe de las exposiciones II Corte --- Proyecto SCLI}
+\textbf{Modalidad:} Individual
+
+\subsection*{Descripción de la actividad}
+Evaluación de la defensa oral y del material de apoyo visual correspondientes a la tercera entrega (E3) del Proyecto de Fin de Curso. El grupo evaluado es el Grupo 3, a cargo del desarrollo del sistema ``SCLI — Sistema de Control de Laboratorios e Infraestructura'', un software con arquitectura distribuida que transita de un diseño monolítico a uno basado en microservicios, persistencia independiente y comunicación.
+
+\subsection*{En general, las diapositivas, qué porcentaje cumplen de los lineamientos dados en la guía:}
+\textbf{80\% de cumplimiento aproximadamente.}
+
+\textbf{Justificación técnica:} El mazo respeta la cantidad de diapositivas de contenido (15 en total, dentro del rango de 14 a 18), la relación de aspecto 16:9, la declaración de uso de IA (Claude para soporte de diseño en la diapositiva 17) y el formato de referencias bajo norma IEEE. A diferencia de otras presentaciones, este grupo sí cumplió con incluir la numeración obligatoria en formato $n/N$ y el pie de página fijo de identificación de la actividad en cada diapositiva. Sin embargo, el mazo presenta la grave falencia de incluir decisiones lógicas de diseño (ADR-003 de fragmentación temporal y ADR-004 de replicación) que, según admite el propio equipo en su diapositiva de alcance real (diapositiva 6), no se encuentran implementadas ni ejecutadas en el repositorio debido a la inexistencia del archivo \texttt{schema.sql}.
+
+\subsection*{Especificación por cada integrante:}
+
+\subsubsection*{1. Isaías Urbina}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\% aproximadamente.
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Logró dar una idea básica de la arquitectura general de red y del clúster de base de datos, aunque se enredó al intentar justificar las falencias de la implementación actual.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Regular. Su discurso fue aceptable al intentar defender la resiliencia del clúster CockroachDB.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} Parcial, de forma aceptable. Utilizó los diagramas de componentes y de red Docker (diapositivas 4 y 5) para detallar el flujo propuesto.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Entendible. Detalló de forma teórica la unión de los tres nodos de base de datos (\texttt{--join}) y el servicio de inicialización, pero no pudo demostrar la carga física del esquema ni el funcionamiento real de las tablas.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Explicó el dominio funcional del sistema, los requisitos no funcionales, la distribución del monolito en 4 microservicios independientes y la configuración básica del clúster CockroachDB en Docker.
+\end{itemize}
+
+\subsubsection*{2. Freddy Farinango}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Explicó de manera entendible el diseño lógico de la persistencia de datos.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Justificó racionalmente las ventajas de aplicar una fragmentación por rango trimestral (ADR-003) y un consenso Raft de 3 réplicas (ADR-004) frente a las alternativas que fueron descartadas en el diseño.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} parcial, de manera entendible. Desarrolló el contenido de las diapositivas 8 y 9 explicando las claves de particionamiento por tabla (como \texttt{fecha\_reserva}) y el concepto de quórum de mayoría (2 de 3) ante caídas de nodos de base de datos.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Explicó los diagramas y el diseño de la política de zonas para la replicación.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Detalló las decisiones técnicas críticas tomadas en la arquitectura: la fragmentación temporal para optimizar la carga de datos por laboratorios y las reglas del protocolo Raft para el quórum de las transacciones distribuidas.
+\end{itemize}
+
+\subsubsection*{3. Harold Vinueza}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Se dio a entender de forma aceptable al exponer las métricas de desarrollo de los servicios académicos y de usuarios, apoyándose en los gráficos estadísticos del mazo.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Mostró correspondencia lógica entre la cantidad de archivos Java de la rama de trabajo y los endpoints REST declarados para el servicio de reservas.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} parcial. Explicó las gráficas de barras de las diapositivas 10 y 11, señalando que el servicio de reservas posee el mayor volumen de código (103 archivos Java) pero cuenta con una baja proporción de archivos de prueba (2,6\%).
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} parcial, a nivel de backend. Detalló que la solución emplea frameworks en Java con Spring Boot y que el flujo de CI en GitHub Actions compila los microservicios, admitiendo que las pruebas de integración con CockroachDB (\texttt{crdb-tests}) están deshabilitadas.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Expuso la evidencia cuantitativa de la implementación (265 archivos Java totales y 18 endpoints REST expuestos), la estructura de integración del pipeline de CI/CD y los resultados desiguales de cobertura de pruebas unitarias por servicio.
+\end{itemize}
+
+\subsubsection*{4. Iván Villamarin}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Su discurso fue entendible y ordenado para guiar la secuencia de la demostración, aunque la solidez técnica se vio limitada debido a que los servicios clave no estaban completamente funcionales.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Argumentó la protección contra condiciones de carrera mediante bloqueo optimista (\texttt{@Version}), aunque no se demostró la concurrencia real sobre el clúster CockroachDB propuesto.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} parcial de manera razonable. Desarrolló el flujo de estados lógicos (PENDIENTE, EN\_REVISIÓN, APROBADA) usando la secuencia de la máquina de estados de las diapositivas 13 y 14.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} De manera entendible. Explicó de forma general el funcionamiento del frontend desarrollado en Vue.js y la validación de tokens de seguridad mediante Spring Security y JWT en el servicio de autenticación.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Describió el ciclo de vida teórico de una solicitud de reserva en la demostración, el funcionamiento de la atomicidad transaccional local, la declaración de asistencia con herramientas de IA y las conclusiones sobre la cobertura de pruebas desigual como riesgo de calidad.
+\end{itemize}
+
+\newpage
+
+% ==========================================
+% INFORME 3: TIENDATECH
+% ==========================================
+\section*{Informe de las exposiciones II Corte --- Proyecto TiendaTech}
+\textbf{Modalidad:} Individual
+
+\subsection*{Descripción de la actividad}
+Evaluación de la defensa oral y del material de apoyo visual correspondientes a la tercera entrega (E3) del Proyecto de Fin de Curso. El grupo evaluado es el de ``TiendaTech'', un software con arquitectura distribuida basada en microservicios, persistencia y flujos de integración REST.
+
+\subsection*{En general, las diapositivas, qué porcentaje cumplen de los lineamientos dados en la guía:}
+\textbf{77\% de cumplimiento aproximadamente.}
+
+\textbf{Justificación técnica:} El mazo cumple de forma aceptable con la extensión recomendada (15 diapositivas de contenido, más portada, declaración de IA y referencias). Cuenta con la numeración visible en formato $n/N$ y el pie de página con el nombre del proyecto en las diapositivas. Se aplicó correctamente la regla de limitar el texto por idea. Como observación técnica de diseño, se presenta una base de datos PostgreSQL compartida a pesar de que la arquitectura es de microservicios, lo que limita la descentralización de los datos. Sin embargo, las decisiones técnicas y los diagramas de componentes se representaron de manera entendible en las láminas.
+
+\subsection*{Especificación por cada integrante:}
+
+\subsubsection*{1. Jhinson Aucatoma}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Se dio a entender de forma aceptable al explicar el problema y el alcance del sistema en esta entrega.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Justificó de manera lógica la separación de responsabilidades y las condiciones críticas del sistema para el aislamiento de fallos entre módulos.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} Parcial. Utilizó el diagrama de la arquitectura vigente (diapositiva 4) para guiar la explicación sobre la integración de pedidos, usuarios, ventas e inventario, evitando una lectura directa de las diapositivas.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Parcial. Detalló que el estado real de la aplicación cuenta con 6 servicios backend operativos, y aclaró que por el momento se mantiene una base de datos PostgreSQL compartida.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Introdujo la ruta de la defensa, el problema operativo de TiendaTech, la vista física de componentes con sus respectivos puertos de red y la comparación del avance planificado frente al estado real del proyecto.
+\end{itemize}
+
+\subsubsection*{2. José Lozano}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Explicó de manera inteligible la justificación de las decisiones de diseño y las evidencias del repositorio del proyecto.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Planteó de forma clara el razonamiento detrás de mantener temporalmente una base de datos única y reutilizar la lógica del monolito para reducir la complejidad inicial del desarrollo.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} Parcial. Comentó de forma aceptable la estructura física del repositorio del proyecto y las estadísticas de la superficie funcional expuesta en la diapositiva 9.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Parcial. Detalló la orquestación del entorno local mediante Docker Compose con 7 servicios activos simultáneamente y la distribución de los 84 endpoints REST declarados donde el servicio de usuarios concentra la mayor parte del código.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Abordó las decisiones técnicas (ADRs de base compartida, monolito y compose local), la evidencia física del código en GitHub y la medición de la densidad de endpoints por microservicio.
+\end{itemize}
+
+\subsubsection*{3. Jeremy Gaibor}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Transmitió de forma entendible la secuencia de transiciones lógicas del checkout y la validación de estados de las compras.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Justificó de manera lógica cómo la confirmación de la factura debe anteponerse a la reducción del inventario para mantener la consistencia transaccional.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} Parcial. Guió la explicación a través de los fragmentos de código del controlador \texttt{pedidos-service}.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Parcial. Explicó la integración de los clientes REST de pedidos con el servicio de ventas.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Explicó la integración crítica de la compra (código en \texttt{pedidos-service}), el flujo de demostración de Postman para el checkout (usuarios, pedidos, ventas e inventario) y los mecanismos de contingencia en caso de fallos.
+\end{itemize}
+
+\subsubsection*{4. Andy Sanchez}
+\begin{itemize}[leftmargin=1.5cm, labelsep=0.3cm]
+    \item[\textbf{--}] \textbf{Del tiempo total, el porcentaje que expuso:} 25\%
+    \item[\textbf{--}] \textbf{Claridad de lo expuesto:} Media. Su presentación sobre el control de calidad, mitigación de riesgos y conclusiones del corte fue entendible y estructurada.
+    \item[\textbf{--}] \textbf{Coherencia del contenido de lo dicho:} Entendible. Relacionó correctamente los puntos validados de la arquitectura con los riesgos técnicos que todavía no se han probado de manera distribuida.
+    \item[\textbf{--}] \textbf{Amplió suficiente el contenido de la diapositiva:} Sí. Detalló de manera clara los compromisos técnicos para la siguiente entrega (E4), como la separación física de bases de datos y la automatización de pruebas de integración con reportes.
+    \item[\textbf{--}] \textbf{Expuso sobre la implementación de la aplicación:} Sí. Detalló la deuda técnica del sistema actual (la fragilidad de usar REST síncrono y los fallos encadenados), proponiendo soluciones como timeouts e idempotencia para el siguiente corte.
+    \item[\textbf{--}] \textbf{Resumen de lo expuesto:} Presentó los resultados de la validación del sistema (integración vs. resiliencia), el plan de mitigación de riesgos técnicos para E4, las conclusiones de la fase de pruebas externas, la declaración de uso de IA (Codex) y las referencias bibliográficas.
+\end{itemize}
+
+\end{document}
